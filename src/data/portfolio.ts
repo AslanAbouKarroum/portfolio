@@ -52,6 +52,8 @@ export const PROFILE = {
   whatsappDisplay: "+961 81 419 768",
   githubUrl: "https://github.com/AslanAbouKarroum",
   githubUsername: "AslanAbouKarroum",
+  xUrl: "https://x.com/AslaneAbK",
+  xHandle: "@AslaneAbK",
   avatarLocal: "/images/avatar.jpg",
   avatarFallback: "https://avatars.githubusercontent.com/u/107276572?v=4",
   heroHeadline: "I build online stores, web apps & business systems.",

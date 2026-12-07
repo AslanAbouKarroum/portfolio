@@ -22,6 +22,7 @@ import { SpotlightCard } from "@/components/SpotlightCard";
 import { ProjectShowcase } from "@/components/ProjectShowcase";
 import { ProjectBriefBuilder } from "@/components/ProjectBriefBuilder";
 import { CommandPalette } from "@/components/CommandPalette";
+import { XIcon } from "@/components/XIcon";
 
 export function PortfolioClient() {
   const [commandOpen, setCommandOpen] = useState(false);
@@ -116,10 +117,22 @@ export function PortfolioClient() {
                     {PROFILE.availability.label}
                   </span>
                 </div>
-                <p className="flex items-center gap-1.5 text-xs text-[var(--text-muted)]">
-                  <MapPin className="h-3.5 w-3.5" />
-                  <span>{PROFILE.location}</span>
-                </p>
+                <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--text-muted)]">
+                  <span className="inline-flex items-center gap-1.5">
+                    <MapPin className="h-3.5 w-3.5" />
+                    <span>{PROFILE.location}</span>
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <a
+                    href={PROFILE.xUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 transition hover:text-[var(--text-primary)]"
+                  >
+                    <XIcon className="h-3 w-3" />
+                    <span>{PROFILE.xHandle}</span>
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -283,6 +296,15 @@ export function PortfolioClient() {
               className="font-mono-tech transition hover:text-[var(--text-primary)]"
             >
               {PROFILE.email}
+            </a>
+            <a
+              href={PROFILE.xUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 transition hover:text-[var(--text-primary)]"
+            >
+              <XIcon className="h-3 w-3" />
+              <span>{PROFILE.xHandle}</span>
             </a>
             <a
               href={PROFILE.githubUrl}

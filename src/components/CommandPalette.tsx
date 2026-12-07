@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { PROFILE, PROJECTS, type ServiceScopeId } from "@/data/portfolio";
 import { useTheme } from "@/components/ThemeProvider";
+import { XIcon } from "@/components/XIcon";
 
 interface CommandPaletteProps {
   open: boolean;
@@ -139,6 +140,17 @@ export function CommandPalette({
           ),
         run: () => {
           toggleTheme();
+          onClose();
+        },
+      },
+      {
+        id: "open-x",
+        group: "Quick Actions",
+        label: `Open X (${PROFILE.xHandle})`,
+        hint: "External",
+        icon: <XIcon className="h-3.5 w-3.5 text-[var(--text-secondary)]" />,
+        run: () => {
+          window.open(PROFILE.xUrl, "_blank", "noopener,noreferrer");
           onClose();
         },
       },
