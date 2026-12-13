@@ -8,6 +8,7 @@ import { SpotlightCard } from "@/components/SpotlightCard";
 import { ToyTalesPreview } from "@/components/previews/ToyTalesPreview";
 import { ElafKurayshPreview } from "@/components/previews/ElafKurayshPreview";
 import { WaterStationPreview } from "@/components/previews/WaterStationPreview";
+import { RoadblockPreview } from "@/components/previews/RoadblockPreview";
 
 interface ProjectShowcaseProps {
   onSelectProjectInquiry: (scope: ServiceScopeId, note: string) => void;
@@ -21,6 +22,8 @@ function renderPreview(project: ProjectItem) {
       return <ElafKurayshPreview />;
     case "water-station":
       return <WaterStationPreview />;
+    case "fantasy-roadblock":
+      return <RoadblockPreview />;
   }
 }
 
@@ -35,7 +38,7 @@ export function ProjectShowcase({
             Selected Work
           </p>
           <h2 className="font-display mt-2 text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl">
-            Three shipped systems.
+            Four shipped products.
           </h2>
         </div>
         <p className="font-mono-tech text-xs text-[var(--text-muted)]">

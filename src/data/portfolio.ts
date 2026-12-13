@@ -1,4 +1,8 @@
-export type ProjectId = "toy-tales" | "elaf-kuraysh" | "water-station";
+export type ProjectId =
+  | "toy-tales"
+  | "elaf-kuraysh"
+  | "water-station"
+  | "fantasy-roadblock";
 
 export type ServiceScopeId =
   | "ecommerce"
@@ -60,7 +64,7 @@ export const PROFILE = {
   heroSubline:
     "Direct, end-to-end execution—from idea to shipped production software.",
   stats: [
-    { value: "3", label: "Commercial Systems Shipped" },
+    { value: "4", label: "Live & Commercial Products" },
     { value: "Web + .exe", label: "Browser & Desktop Delivery" },
     { value: "1-on-1", label: "Direct With The Builder" },
   ],
@@ -91,7 +95,7 @@ export const DELIVERABLES: ServiceDeliverable[] = [
 ];
 
 /**
- * ONLY THE 3 FEATURED PROJECTS
+ * FEATURED PROJECTS
  */
 export const PROJECTS: ProjectItem[] = [
   {
@@ -152,6 +156,26 @@ export const PROJECTS: ProjectItem[] = [
     ctaLabel: "Open Preview",
     scopePreset: "business-system",
     accentHex: "#0EA5E9",
+  },
+  {
+    id: "fantasy-roadblock",
+    index: "04",
+    name: "Fantasy Roadblock",
+    category: "Real-Time Web Game & AI Bot",
+    tagline:
+      "Bilingual EN/AR daily prediction game for Lebanon's road closures—powered by an AI Telegram watcher bot.",
+    status: "Live Production",
+    highlights: [
+      "English & Arabic (RTL) ultra-light PWA",
+      "Auto 1×–3× underdog multipliers & scoring",
+      "20-player public & private friend leagues",
+      "Gemini AI bot auto-parses live road alerts",
+    ],
+    stack: ["React", "TypeScript", "Supabase", "Gemini AI", "PWA"],
+    liveUrl: "https://fantasyroadblock.vercel.app/",
+    ctaLabel: "Play Live App",
+    scopePreset: "custom-web-app",
+    accentHex: "#F43F5E",
   },
 ];
 

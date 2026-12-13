@@ -1,6 +1,6 @@
 # Aslan Abou Karroum — Freelance Portfolio
 
-Direct, client-focused freelance portfolio showcasing **Toy Tales**, **Elaf Kuraysh**, and **Water Station System** with live interactive project previews, a 30-second project brief builder (WhatsApp & Email), Dark Studio / Editorial Light theme toggle, and a `⌘K` / `Ctrl+K` command palette.
+Direct, client-focused freelance portfolio showcasing **Toy Tales**, **Elaf Kuraysh**, **Water Station System**, and **Fantasy Roadblock** with live interactive project previews, a 30-second project brief builder (WhatsApp & Email), Dark Studio / Editorial Light theme toggle, and a `⌘K` / `Ctrl+K` command palette.
 
 ## Quick Customization
 

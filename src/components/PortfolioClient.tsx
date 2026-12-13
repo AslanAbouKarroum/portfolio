@@ -14,6 +14,7 @@ import {
 import {
   DELIVERABLES,
   PROFILE,
+  PROJECTS,
   type ServiceScopeId,
 } from "@/data/portfolio";
 import { Navbar } from "@/components/Navbar";
@@ -159,7 +160,7 @@ export function PortfolioClient() {
                 href="#work"
                 className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-5 py-3 text-sm font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-subtle)]"
               >
-                <span>See Work (3)</span>
+                <span>See Work ({PROJECTS.length})</span>
                 <ArrowDown className="h-4 w-4" />
               </a>
 
